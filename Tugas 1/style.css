@@ -1,0 +1,15 @@
+        body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; color: #333; }
+        header { background: #1e3a8a; color: white; padding: 1.5rem 2rem; text-align: center; }
+        nav { background: #172554; padding: 0.75rem; text-align: center; position: sticky; top: 0; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        main { max-width: 850px; margin: 2rem auto; padding: 0 1.5rem; }
+        section { margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid #e5e7eb; text-align: center;}
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        th { border: 1px solid #cbd5e1; padding: 0.75rem; text-align: center; }
+        td { border: 1px solid #cbd5e1; padding: 0.75rem; text-align: left; }
+        th { background-color: #f1f5f9; }
+        button { padding: 0.6rem; font-size: 1rem; border: 1px solid #cbd5e1; border-radius: 4px; }
+        button { background: #14b06f; color: white; border: none; cursor: pointer; font-weight: bold; }
+        button:hover { background: #1d4ed8; }
+        footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 1.5rem; }

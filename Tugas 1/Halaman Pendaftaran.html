@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran</title>
+    <link rel="stylesheet" href="style halaman pendaftaran.css">
+</head>
+<body>
+    <!-- Bagian Kepala -->
+    <header>
+        <h1>Festival Film Pendek ITB STIKOM Bali 2026</h1>
+        <p>Kolaborasi Teknologi Saat Ini dan Kreativitas</p>
+    </header>
+
+    <!-- Bagian Formulir -->
+  <h2>Pendaftaran Peserta</h2>
+    <form action="validasi.php" method="POST">
+    <div class="row">
+      <label for="input-nim-nik">NIM atau NIK:</label><br>
+      <input type="text" id="input-nim-nik" name="nim_nik" required>
+    </div><br>
+
+    <div class="row">
+      <label for="nama">Nama Lengkap:</label><br>
+      <input type="text" id="nama" name="nama" required>
+    </div><br>
+
+    <div class="row">
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required>
+    </div><br>
+
+    <div class="row">
+      <label for="password">Kata Sandi:</label><br>
+      <input type="password" id="password" name="password" required>
+    </div><br>
+
+    <div class="row">
+      <label for="password">Kategori Peserta:</label><br>
+      <select name="kategori" id="kategori" required>
+        <option value="pelajar">Pelajar / Mahasiswa</option>
+        <option value="umum">Professional / Umum</option>
+      </select>
+    </div><br>
+
+    <div class="row">
+      <label for="password">Kata Sandi:</label><br>
+      <input type="password" id="password" name="password" required>
+    </div><br>
+
+    <div class="row">
+      <label for="prodi">Program Studi:</label><br>
+      <select id="prodi" name="prodi">
+        <option value="mi">D3 - Manajemen Informatika</option>
+        <option value="sk">S1 - Sistem Komputer</option>
+        <option value="si">S1 - Sistem Informasi</option>
+        <option value="ti">S1 - Teknologi Informasi</option>
+        <option value="bd">S1 - Bisnis Digital</option>
+        <option value="si2">S2 - Sistem Informasi</option>
+      </select>
+    </div><br>
+
+    <div>
+      <label for="alamat">Alamat:</label><br>
+      <textarea id="alamat" name="alamat" rows="3"></textarea>
+    </div><br>
+
+    <button type="submit">Daftar</button>
+  </form><br>
+
+<!-- Bagian Kaki Halaman -->
+    <footer>
+        <p>&copy; 2026 Panitia Festival ITB STIKOM Bali. Dibuat oleh : 260040078_I Made Ardika.</p>
+    </footer>
+</body>
+</html>
